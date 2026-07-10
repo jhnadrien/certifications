@@ -17,10 +17,10 @@ The goal of this repository is to maintain a centralized collection of my verifi
 | Certification | Provider | Status |
 |---------------|----------|--------|
 | Fortinet NSE 1 – Certified Associate in Cybersecurity | Fortinet | ✅ Completed |
-| Fortinet NSE 2 – Certified Associate in Cybersecurity | Fortinet | ✅ Completed |
 | Sophos Engineer | Sophos | ✅ Completed |
 | Sophos Technician | Sophos | ✅ Completed |
 | Networking & Cybersecurity Training | Experts Academy | ✅ Completed |
+| Internship / OJT | Universal Access and System Solutions Inc. (UAS) | ✅ Completed |
 
 > Additional certifications will be added as I continue expanding my knowledge and skills.
 
@@ -30,9 +30,9 @@ The goal of this repository is to maintain a centralized collection of my verifi
 
 ```
 certifications/
+├── Cisco Networking Academy/
 ├── Fortinet/
 ├── Sophos/
-├── Experts Academy/
 └── README.md
 ```
 
