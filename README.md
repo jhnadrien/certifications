@@ -20,6 +20,7 @@ The goal of this repository is to maintain a centralized collection of my verifi
 | Sophos Engineer | Sophos | ✅ Completed |
 | Sophos Technician | Sophos | ✅ Completed |
 | Networking & Cybersecurity Training | Experts Academy | ✅ Completed |
+| Introduction to Networking | Nvidia | ✅ Completed |
 | Internship / OJT | Universal Access and System Solutions Inc. (UAS) | ✅ Completed |
 
 > Additional certifications will be added as I continue expanding my knowledge and skills.
@@ -33,6 +34,8 @@ certifications/
 ├── Cisco Networking Academy/
 ├── Fortinet/
 ├── Sophos/
+├── Nvidia/
+├── Universal Access and System Solution Inc. (UAS)/
 └── README.md
 ```
 
