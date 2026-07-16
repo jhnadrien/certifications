@@ -34,9 +34,9 @@ The goal of this repository is to maintain a centralized collection of my verifi
 certifications/
 ├── Cisco Networking Academy/
 ├── Fortinet/
-├── Sophos/
-├── Nvidia/
 ├── InfoSec/
+├── Nvidia/
+├── Sophos/
 ├── Universal Access and System Solution Inc. (UAS)/
 └── README.md
 ```
